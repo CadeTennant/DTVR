@@ -1,4 +1,7 @@
-//Cade Tennant University of Arkansas College of Engineering Mechanical Engineerign Major
+//Cade Tennant 
+//University of Arkansas
+//College of Engineering 
+//Mechanical Engineering Major
 
 void setup() {
   // put your setup code here, to run once:
