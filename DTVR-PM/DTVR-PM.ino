@@ -6,7 +6,7 @@
 //Includes:
 #include <arduino.h> //basic
 #include <Stepper.h> //For Stepper control
-#include <Wire.h> //For button controll
+#include <Wire.h> //For button control
 
 
 //Global Constants for System setup
